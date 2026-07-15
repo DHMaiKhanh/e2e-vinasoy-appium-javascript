@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "phone": "0912345678",
+    "password": "Vinasoy@123"
+  },
+  "invalidUser": {
+    "phone": "0900000000",
+    "password": "wrongpassword"
+  }
+}
